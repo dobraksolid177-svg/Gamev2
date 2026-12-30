@@ -1,0 +1,12 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><title>Skybound: Lost World 3D</title><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0a1020"><link rel="apple-touch-icon" href="icon-192.png"><link rel="stylesheet" href="style.css"></head><body>
+<canvas id="c"></canvas>
+<div id="hud"><div id="stat"></div><canvas id="map" width="120" height="120"></canvas><div id="msg"></div><button id="pause">Jeda</button></div>
+<div id="touch"><div id="joy"><i></i></div><div id="btns"><button data-k="ShiftLeft">Lari</button><button data-k="Space">Lompat</button><button data-k="KeyE">Aksi</button><button data-k="KeyF">Kendaraan</button></div></div>
+<div id="menu"><h1>Skybound<small>Lost World 3D</small></h1>
+<button id="new">Mulai baru</button><button id="cont">Lanjutkan</button><button id="save">Simpan</button>
+<label>Grafik<select id="q"><option value="0.6">Rendah</option><option value="1" selected>Sedang</option><option value="1.5">Tinggi</option></select></label>
+<label>Volume<input id="vol" type="range" min="0" max="1" step=".1" value=".5"></label>
+<label>Hujan<input id="rain" type="checkbox"></label>
+<button id="inst" hidden>Pasang aplikasi</button><button id="zip">Unduh ZIP</button>
+<p>PC: WASD, Shift, Spasi, seret mouse, E, F, Esc.<br>HP: joystick, tombol, geser layar untuk kamera.</p></div>
+<script type="module" src="src/main.js"></script></body></html>
